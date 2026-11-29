@@ -50,6 +50,13 @@
   ],
   "events": [
     {
+      "kind": "achievement",
+      "subject": "collector",
+      "from": "1",
+      "to": "2",
+      "at": "2026-11-29T23:05:31.933Z"
+    },
+    {
       "kind": "stat",
       "subject": "VIT",
       "from": "A",
@@ -96,13 +103,6 @@
       "subject": "INT",
       "from": "B",
       "to": "A",
-      "at": "2026-11-23T13:01:39.806Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "yolo",
-      "from": "2",
-      "to": "3",
       "at": "2026-11-23T13:01:39.806Z"
     }
   ],
@@ -215,7 +215,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 14
+      "value": 15
     },
     {
       "id": "boss-slayer",
@@ -229,12 +229,17 @@
     },
     {
       "id": "collector",
-      "tier": 1,
-      "value": 6
+      "tier": 2,
+      "value": 7
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-29",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-11-28",
         "cleared": 0,
@@ -274,7 +279,7 @@
     "perfectDays": 3,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 14,
+    "questsDone": 15,
     "bosses": [
       "2026-11-23",
       "2026-11-16"
@@ -286,8 +291,9 @@
       "issue",
       "average",
       "two-repos",
-      "streak"
+      "streak",
+      "mp"
     ]
   },
-  "syncedAt": "2026-11-28T22:44:23.163Z"
+  "syncedAt": "2026-11-29T23:05:31.933Z"
 }
