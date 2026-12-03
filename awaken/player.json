@@ -95,8 +95,8 @@
     },
     {
       "id": "weekend-warrior",
-      "tier": 1,
-      "value": 21
+      "tier": 0,
+      "value": 17
     },
     {
       "id": "gate-opener",
@@ -146,12 +146,12 @@
     {
       "id": "berserker",
       "tier": 3,
-      "value": 243
+      "value": 354
     },
     {
       "id": "diligent",
       "tier": 1,
-      "value": 68
+      "value": 69
     },
     {
       "id": "daily-grinder",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 16
+      "value": 17
     },
     {
       "id": "boss-slayer",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-03",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-01",
         "cleared": 0,
@@ -240,7 +245,7 @@
     "perfectDays": 3,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 16,
+    "questsDone": 17,
     "bosses": [
       "2026-11-23",
       "2026-11-16"
@@ -256,5 +261,5 @@
       "mp"
     ]
   },
-  "syncedAt": "2026-12-02T14:25:07.380Z"
+  "syncedAt": "2026-12-03T18:47:06.921Z"
 }
