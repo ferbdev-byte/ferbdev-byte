@@ -48,15 +48,7 @@
       "percentile": 0
     }
   ],
-  "events": [
-    {
-      "kind": "achievement",
-      "subject": "collector",
-      "from": "1",
-      "to": "2",
-      "at": "2026-11-29T23:05:31.933Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -187,6 +179,11 @@
   "quests": {
     "days": [
       {
+        "date": "2026-12-06",
+        "cleared": 0,
+        "total": 3
+      },
+      {
         "date": "2026-12-05",
         "cleared": 2,
         "total": 3
@@ -272,5 +269,5 @@
       "mp"
     ]
   },
-  "syncedAt": "2026-12-05T23:09:43.285Z"
+  "syncedAt": "2026-12-06T23:16:46.649Z"
 }
