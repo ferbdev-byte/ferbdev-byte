@@ -2,26 +2,26 @@
   "login": "ferbdev-byte",
   "level": 7,
   "overall": "B",
-  "overallPercentile": 0.7921218647715008,
+  "overallPercentile": 0.787537576712082,
   "layout": "custom",
   "class": {
-    "name": "Blade Master",
-    "element": "Lightning",
-    "from": "JavaScript"
+    "name": "Grand Magus",
+    "element": "Arcane",
+    "from": "Python"
   },
   "title": "Berserker",
   "stats": [
     {
       "code": "STR",
-      "value": 102,
+      "value": 89,
       "rank": "C",
-      "percentile": 0.6818221259256763
+      "percentile": 0.650426841821272
     },
     {
       "code": "AGI",
-      "value": 66,
+      "value": 65,
       "rank": "S",
-      "percentile": 0.9729009417484948
+      "percentile": 0.9723029115957618
     },
     {
       "code": "INT",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 11,
-      "rank": "S",
-      "percentile": 0.9499142157630279
+      "value": 10,
+      "rank": "A",
+      "percentile": 0.9348315269247548
     },
     {
       "code": "LUK",
@@ -48,27 +48,35 @@
       "percentile": 0
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "stat",
+      "subject": "VIT",
+      "from": "S",
+      "to": "A",
+      "at": "2026-12-16T08:00:08.750Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 2,
-      "value": 66
+      "value": 65
     },
     {
       "id": "quickdraw",
       "tier": 3,
-      "value": 81
+      "value": 80
     },
     {
       "id": "yolo",
       "tier": 3,
-      "value": 66
+      "value": 65
     },
     {
       "id": "relentless",
-      "tier": 1,
-      "value": 102
+      "tier": 0,
+      "value": 89
     },
     {
       "id": "unbroken",
@@ -78,12 +86,12 @@
     {
       "id": "night-owl",
       "tier": 0,
-      "value": 8
+      "value": 0
     },
     {
       "id": "early-bird",
       "tier": 0,
-      "value": 2
+      "value": 3
     },
     {
       "id": "weekend-warrior",
@@ -93,7 +101,7 @@
     {
       "id": "gate-opener",
       "tier": 1,
-      "value": 9
+      "value": 8
     },
     {
       "id": "raider",
@@ -158,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 32
+      "value": 34
     },
     {
       "id": "boss-slayer",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-15",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-14",
         "cleared": 2,
@@ -292,7 +305,7 @@
     "perfectDays": 3,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 32,
+    "questsDone": 34,
     "bosses": [
       "2026-12-07",
       "2026-11-30",
@@ -311,5 +324,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-15T13:17:04.710Z"
+  "syncedAt": "2026-12-16T08:00:08.750Z"
 }
