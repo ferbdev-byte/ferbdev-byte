@@ -1,27 +1,27 @@
 {
   "login": "ferbdev-byte",
-  "level": 7,
-  "overall": "B",
-  "overallPercentile": 0.787537576712082,
+  "level": 25,
+  "overall": "S",
+  "overallPercentile": 0.9738154627747576,
   "layout": "custom",
   "class": {
-    "name": "Grand Magus",
-    "element": "Arcane",
-    "from": "Python"
+    "name": "Illusionist",
+    "element": "Wind",
+    "from": "HTML"
   },
   "title": "Berserker",
   "stats": [
     {
       "code": "STR",
-      "value": 89,
-      "rank": "C",
-      "percentile": 0.650426841821272
+      "value": 3295,
+      "rank": "SSS",
+      "percentile": 0.9967784113608061
     },
     {
       "code": "AGI",
-      "value": 65,
-      "rank": "S",
-      "percentile": 0.9723029115957618
+      "value": 664,
+      "rank": "EX",
+      "percentile": 0.9997417685519185
     },
     {
       "code": "INT",
@@ -31,15 +31,15 @@
     },
     {
       "code": "VIT",
-      "value": 10,
-      "rank": "A",
-      "percentile": 0.9348315269247548
+      "value": 13,
+      "rank": "S",
+      "percentile": 0.9697425344997549
     },
     {
       "code": "LUK",
-      "value": 0,
-      "rank": "E",
-      "percentile": 0
+      "value": 1,
+      "rank": "B",
+      "percentile": 0.7912280168701755
     },
     {
       "code": "CHA",
@@ -50,33 +50,82 @@
   ],
   "events": [
     {
+      "kind": "level",
+      "subject": "Level",
+      "from": "7",
+      "to": "25",
+      "at": "2026-12-22T21:53:36.735Z"
+    },
+    {
+      "kind": "overall",
+      "subject": "Overall rank",
+      "from": "B",
+      "to": "S",
+      "at": "2026-12-22T21:53:36.735Z"
+    },
+    {
+      "kind": "stat",
+      "subject": "STR",
+      "from": "C",
+      "to": "SSS",
+      "at": "2026-12-22T21:53:36.735Z"
+    },
+    {
+      "kind": "stat",
+      "subject": "AGI",
+      "from": "S",
+      "to": "EX",
+      "at": "2026-12-22T21:53:36.735Z"
+    },
+    {
       "kind": "stat",
       "subject": "VIT",
-      "from": "S",
-      "to": "A",
-      "at": "2026-12-16T08:00:08.750Z"
+      "from": "A",
+      "to": "S",
+      "at": "2026-12-22T21:53:36.735Z"
+    },
+    {
+      "kind": "stat",
+      "subject": "LUK",
+      "from": "E",
+      "to": "B",
+      "at": "2026-12-22T21:53:36.735Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "pull-shark",
+      "from": "2",
+      "to": "3",
+      "at": "2026-12-22T21:53:36.735Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "relentless",
+      "from": "0",
+      "to": "2",
+      "at": "2026-12-22T21:53:36.735Z"
     }
   ],
   "achievements": [
     {
       "id": "pull-shark",
-      "tier": 2,
-      "value": 65
+      "tier": 3,
+      "value": 656
     },
     {
       "id": "quickdraw",
       "tier": 3,
-      "value": 80
+      "value": 72
     },
     {
       "id": "yolo",
       "tier": 3,
-      "value": 65
+      "value": 100
     },
     {
       "id": "relentless",
-      "tier": 0,
-      "value": 89
+      "tier": 2,
+      "value": 3295
     },
     {
       "id": "unbroken",
@@ -85,23 +134,23 @@
     },
     {
       "id": "night-owl",
-      "tier": 0,
-      "value": 0
+      "tier": 1,
+      "value": 20
     },
     {
       "id": "early-bird",
-      "tier": 0,
-      "value": 3
+      "tier": 1,
+      "value": 15
     },
     {
       "id": "weekend-warrior",
       "tier": 0,
-      "value": 16
+      "value": 15
     },
     {
       "id": "gate-opener",
       "tier": 1,
-      "value": 8
+      "value": 10
     },
     {
       "id": "raider",
@@ -110,8 +159,8 @@
     },
     {
       "id": "flawless",
-      "tier": 3,
-      "value": 100
+      "tier": 2,
+      "value": 99
     },
     {
       "id": "healer",
@@ -126,7 +175,7 @@
     {
       "id": "star-collector",
       "tier": 0,
-      "value": 0
+      "value": 1
     },
     {
       "id": "beacon",
@@ -151,7 +200,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 82
+      "value": 83
     },
     {
       "id": "daily-grinder",
@@ -166,7 +215,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 46
+      "value": 48
     },
     {
       "id": "boss-slayer",
@@ -181,11 +230,16 @@
     {
       "id": "collector",
       "tier": 2,
-      "value": 8
+      "value": 9
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-22",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-21",
         "cleared": 1,
@@ -335,7 +389,7 @@
     "perfectDays": 5,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 46,
+    "questsDone": 48,
     "bosses": [
       "2026-12-14",
       "2026-12-07",
@@ -352,8 +406,9 @@
       "two-repos",
       "streak",
       "mp",
-      "weekend"
+      "weekend",
+      "commit"
     ]
   },
-  "syncedAt": "2026-12-21T23:31:33.896Z"
+  "syncedAt": "2026-12-22T21:53:36.735Z"
 }
