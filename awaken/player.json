@@ -1,8 +1,8 @@
 {
   "login": "ferbdev-byte",
-  "level": 27,
+  "level": 28,
   "overall": "S",
-  "overallPercentile": 0.9777404997208078,
+  "overallPercentile": 0.978554186928549,
   "layout": "custom",
   "class": {
     "name": "Illusionist",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 4338,
+      "value": 4433,
       "rank": "SSS",
-      "percentile": 0.9981584856846362
+      "percentile": 0.9982401101112071
     },
     {
       "code": "AGI",
-      "value": 702,
+      "value": 716,
       "rank": "EX",
-      "percentile": 0.999776910135728
+      "percentile": 0.9997882776341536
     },
     {
       "code": "INT",
@@ -49,6 +49,13 @@
     }
   ],
   "events": [
+    {
+      "kind": "level",
+      "subject": "Level",
+      "from": "27",
+      "to": "28",
+      "at": "2026-12-26T20:48:51.420Z"
+    },
     {
       "kind": "achievement",
       "subject": "early-bird",
@@ -97,25 +104,18 @@
       "from": "C",
       "to": "SSS",
       "at": "2026-12-22T21:53:36.735Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "AGI",
-      "from": "S",
-      "to": "EX",
-      "at": "2026-12-22T21:53:36.735Z"
     }
   ],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 3,
-      "value": 695
+      "value": 709
     },
     {
       "id": "quickdraw",
       "tier": 3,
-      "value": 57
+      "value": 53
     },
     {
       "id": "yolo",
@@ -125,7 +125,7 @@
     {
       "id": "relentless",
       "tier": 2,
-      "value": 4338
+      "value": 4433
     },
     {
       "id": "unbroken",
@@ -135,17 +135,17 @@
     {
       "id": "night-owl",
       "tier": 0,
-      "value": 13
+      "value": 7
     },
     {
       "id": "early-bird",
       "tier": 1,
-      "value": 22
+      "value": 15
     },
     {
       "id": "weekend-warrior",
       "tier": 0,
-      "value": 14
+      "value": 15
     },
     {
       "id": "gate-opener",
@@ -200,7 +200,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 86
+      "value": 87
     },
     {
       "id": "daily-grinder",
@@ -215,7 +215,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 56
+      "value": 57
     },
     {
       "id": "boss-slayer",
@@ -235,6 +235,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-26",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-25",
         "cleared": 2,
@@ -404,7 +409,7 @@
     "perfectDays": 7,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 56,
+    "questsDone": 57,
     "bosses": [
       "2026-12-21",
       "2026-12-14",
@@ -426,5 +431,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-25T21:55:38.390Z"
+  "syncedAt": "2026-12-26T20:48:51.420Z"
 }
