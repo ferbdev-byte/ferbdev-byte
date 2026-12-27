@@ -2,7 +2,7 @@
   "login": "ferbdev-byte",
   "level": 28,
   "overall": "S",
-  "overallPercentile": 0.978554186928549,
+  "overallPercentile": 0.978913619307186,
   "layout": "custom",
   "class": {
     "name": "Illusionist",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 4433,
+      "value": 4467,
       "rank": "SSS",
-      "percentile": 0.9982401101112071
+      "percentile": 0.9982681046334668
     },
     {
       "code": "AGI",
-      "value": 716,
+      "value": 724,
       "rank": "EX",
-      "percentile": 0.9997882776341536
+      "percentile": 0.999794436026965
     },
     {
       "code": "INT",
@@ -110,22 +110,22 @@
     {
       "id": "pull-shark",
       "tier": 3,
-      "value": 709
+      "value": 717
     },
     {
       "id": "quickdraw",
       "tier": 3,
-      "value": 53
+      "value": 54
     },
     {
       "id": "yolo",
       "tier": 3,
-      "value": 99
+      "value": 98
     },
     {
       "id": "relentless",
       "tier": 2,
-      "value": 4433
+      "value": 4467
     },
     {
       "id": "unbroken",
@@ -140,12 +140,12 @@
     {
       "id": "early-bird",
       "tier": 1,
-      "value": 15
+      "value": 17
     },
     {
       "id": "weekend-warrior",
       "tier": 0,
-      "value": 15
+      "value": 16
     },
     {
       "id": "gate-opener",
@@ -200,7 +200,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 87
+      "value": 88
     },
     {
       "id": "daily-grinder",
@@ -215,7 +215,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 57
+      "value": 59
     },
     {
       "id": "boss-slayer",
@@ -235,6 +235,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-27",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-26",
         "cleared": 1,
@@ -409,7 +414,7 @@
     "perfectDays": 7,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 57,
+    "questsDone": 59,
     "bosses": [
       "2026-12-21",
       "2026-12-14",
@@ -431,5 +436,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-26T20:48:51.420Z"
+  "syncedAt": "2026-12-27T21:24:39.346Z"
 }
