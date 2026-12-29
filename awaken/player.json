@@ -2,7 +2,7 @@
   "login": "ferbdev-byte",
   "level": 28,
   "overall": "S",
-  "overallPercentile": 0.978913619307186,
+  "overallPercentile": 0.9789233112538838,
   "layout": "custom",
   "class": {
     "name": "Illusionist",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 4467,
+      "value": 4469,
       "rank": "SSS",
-      "percentile": 0.9982681046334668
+      "percentile": 0.9982697321010686
     },
     {
       "code": "AGI",
@@ -125,7 +125,7 @@
     {
       "id": "relentless",
       "tier": 2,
-      "value": 4467
+      "value": 4469
     },
     {
       "id": "unbroken",
@@ -200,12 +200,12 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 88
+      "value": 89
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 7
+      "value": 8
     },
     {
       "id": "perfect-week",
@@ -215,7 +215,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 59
+      "value": 62
     },
     {
       "id": "boss-slayer",
@@ -235,6 +235,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-28",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-27",
         "cleared": 2,
@@ -411,10 +416,10 @@
         "total": 3
       }
     ],
-    "perfectDays": 7,
-    "run": 0,
+    "perfectDays": 8,
+    "run": 1,
     "bestRun": 2,
-    "questsDone": 59,
+    "questsDone": 62,
     "bosses": [
       "2026-12-21",
       "2026-12-14",
@@ -436,5 +441,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-27T21:24:39.346Z"
+  "syncedAt": "2026-12-29T01:01:40.216Z"
 }
