@@ -2,7 +2,7 @@
   "login": "ferbdev-byte",
   "level": 28,
   "overall": "S",
-  "overallPercentile": 0.9789233112538838,
+  "overallPercentile": 0.9789571019303175,
   "layout": "custom",
   "class": {
     "name": "Illusionist",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 4469,
+      "value": 4471,
       "rank": "SSS",
-      "percentile": 0.9982697321010686
+      "percentile": 0.998271357450469
     },
     {
       "code": "AGI",
-      "value": 724,
+      "value": 725,
       "rank": "EX",
-      "percentile": 0.999794436026965
+      "percentile": 0.9997951893555894
     },
     {
       "code": "INT",
@@ -83,34 +83,13 @@
       "from": "0",
       "to": "1",
       "at": "2026-12-23T21:54:07.305Z"
-    },
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "7",
-      "to": "25",
-      "at": "2026-12-22T21:53:36.735Z"
-    },
-    {
-      "kind": "overall",
-      "subject": "Overall rank",
-      "from": "B",
-      "to": "S",
-      "at": "2026-12-22T21:53:36.735Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "STR",
-      "from": "C",
-      "to": "SSS",
-      "at": "2026-12-22T21:53:36.735Z"
     }
   ],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 3,
-      "value": 717
+      "value": 718
     },
     {
       "id": "quickdraw",
@@ -120,12 +99,12 @@
     {
       "id": "yolo",
       "tier": 3,
-      "value": 98
+      "value": 97
     },
     {
       "id": "relentless",
       "tier": 2,
-      "value": 4469
+      "value": 4471
     },
     {
       "id": "unbroken",
@@ -145,7 +124,7 @@
     {
       "id": "weekend-warrior",
       "tier": 0,
-      "value": 16
+      "value": 15
     },
     {
       "id": "gate-opener",
@@ -200,7 +179,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 89
+      "value": 90
     },
     {
       "id": "daily-grinder",
@@ -215,7 +194,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 62
+      "value": 64
     },
     {
       "id": "boss-slayer",
@@ -235,6 +214,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-29",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-28",
         "cleared": 3,
@@ -417,9 +401,9 @@
       }
     ],
     "perfectDays": 8,
-    "run": 1,
+    "run": 0,
     "bestRun": 2,
-    "questsDone": 62,
+    "questsDone": 64,
     "bosses": [
       "2026-12-21",
       "2026-12-14",
@@ -441,5 +425,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-29T01:01:40.216Z"
+  "syncedAt": "2026-12-29T22:41:08.577Z"
 }
